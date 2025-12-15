@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Líam Marido de Aluguel</title>
+    <meta name="description" content="Entre em contato com Líam Marido de Aluguel. Atendimento 24 horas na Grande Florianópolis. Telefone: (48) 98870-2634">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="logo.png" alt="Líam Marido de Aluguel" class="logo-img">
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="nav" id="mainNav">
+                    <a href="index.html" class="nav-link">Início</a>
+                    <a href="servicos.html" class="nav-link">Serviços</a>
+                    <a href="portfolio.html" class="nav-link">Portfólio</a>
+                    <a href="quem-somos.html" class="nav-link">Quem Somos</a>
+                    <a href="contato.html" class="nav-link active">Contato</a>
+                </nav>
+                <a href="tel:+5548988702634" class="btn btn-primary phone-btn">
+                    <span class="icon">📞</span> (48) 98870-2634
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Contato 24 Horas</h1>
+                <p>Estamos prontos para atender você a qualquer momento</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Atendimento Imediato</h2>
+                        <p>Para emergências e atendimento urgente, entre em contato diretamente por telefone ou WhatsApp.</p>
+
+                        <div class="contact-card whatsapp-card">
+                            <div class="contact-card-icon">📞</div>
+                            <div class="contact-card-content">
+                                <h3>Telefone / WhatsApp</h3>
+                                <a href="tel:+5548988702634" class="contact-number">(48) 98870-2634</a>
+                                <p>Disponível 24 horas para chamadas e mensagens</p>
+                                <div class="contact-buttons">
+                                    <a href="tel:+5548988702634" class="btn btn-primary">📞 Ligar</a>
+                                    <a href="https://wa.me/5548988702634" target="_blank" class="btn btn-whatsapp">💬 WhatsApp</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon">🕐</div>
+                            <div class="contact-card-content">
+                                <h3>Horário de Atendimento</h3>
+                                <p class="highlight">Aberto 24 horas</p>
+                                <p>Todos os dias da semana, incluindo feriados</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon">📍</div>
+                            <div class="contact-card-content">
+                                <h3>Localização</h3>
+                                <p class="highlight">Rua Tereza Cristina</p>
+                                <p>Florianópolis, SC, Brasil</p>
+                                <p class="subtext">Atendemos toda a Grande Florianópolis</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <div class="form-card">
+                            <h2>Orçamento Não Urgente</h2>
+                            <p>Preencha o formulário abaixo e enviaremos sua solicitação via WhatsApp. Você pode anexar até 3 fotos do problema.</p>
+
+                            <form id="quoteForm" class="quote-form">
+                                <div class="form-group">
+                                    <label for="name">Nome *</label>
+                                    <input type="text" id="name" name="name" required placeholder="Seu nome completo">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone">Telefone *</label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="(48) 99999-9999">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">E-mail</label>
+                                    <input type="email" id="email" name="email" placeholder="seu@email.com">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="service">Tipo de Serviço *</label>
+                                    <select id="service" name="service" required>
+                                        <option value="">Selecione um serviço</option>
+                                        <option value="Elétrica">Elétrica</option>
+                                        <option value="Hidráulica">Hidráulica</option>
+                                        <option value="Montagem de Móveis">Montagem de Móveis</option>
+                                        <option value="Pintura">Pintura</option>
+                                        <option value="Instalações">Instalações</option>
+                                        <option value="Pequenos Reparos">Pequenos Reparos</option>
+                                        <option value="Reforma">Reforma</option>
+                                        <option value="Outro">Outro</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message">Descrição do Serviço *</label>
+                                    <textarea id="message" name="message" rows="4" required placeholder="Descreva o serviço que você precisa..."></textarea>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="photos">Fotos (Opcional - Máx. 3 fotos)</label>
+                                    <div class="file-upload">
+                                        <label for="photos" class="file-upload-label">
+                                            <span class="file-upload-icon">📎</span>
+                                            <span>Clique para adicionar fotos (PNG, JPG até 5MB)</span>
+                                        </label>
+                                        <input type="file" id="photos" name="photos" accept="image/*" multiple>
+                                        <div id="fileList" class="file-list"></div>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-whatsapp btn-lg btn-block">
+                                    💬 Enviar via WhatsApp
+                                </button>
+
+                                <p class="form-note">Ao enviar, você será redirecionado para o WhatsApp para finalizar o envio das informações.</p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Nossa Região de Atendimento</h2>
+                    <p>Atendemos toda a Grande Florianópolis com rapidez</p>
+                </div>
+
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56453.18635990718!2d-48.57959482089844!3d-27.595377999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9527394eb2c632d7%3A0x81bc550b6a04c746!2sRua%20Tereza%20Cristina%2C%20Florian%C3%B3polis%20-%20SC!5e0!3m2!1spt-BR!2sbr!4v1650000000000!5m2!1spt-BR!2sbr" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <div class="cities-grid">
+                    <div class="city-card">
+                        <p class="city-name">Florianópolis</p>
+                        <p class="city-desc">Centro e todos os bairros</p>
+                    </div>
+                    <div class="city-card">
+                        <p class="city-name">São José</p>
+                        <p class="city-desc">Todas as regiões</p>
+                    </div>
+                    <div class="city-card">
+                        <p class="city-name">Palhoça</p>
+                        <p class="city-desc">Todas as regiões</p>
+                    </div>
+                    <div class="city-card">
+                        <p class="city-name">Biguaçu</p>
+                        <p class="city-desc">Todas as regiões</p>
+                    </div>
+                    <div class="city-card">
+                        <p class="city-name">Santo Amaro</p>
+                        <p class="city-desc">Região completa</p>
+                    </div>
+                    <div class="city-card">
+                        <p class="city-name">Gov. Celso Ramos</p>
+                        <p class="city-desc">Região completa</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Líam Marido de Aluguel</h3>
+                    <p>Serviços de manutenção e reparos disponíveis 24 horas na Grande Florianópolis.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="servicos.html">Serviços</a></li>
+                        <li><a href="portfolio.html">Portfólio</a></li>
+                        <li><a href="quem-somos.html">Quem Somos</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>📞 (48) 98870-2634</li>
+                        <li>📍 Rua Tereza Cristina<br>Florianópolis, SC</li>
+                        <li>🕐 Aberto 24 horas</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Área de Atendimento</h4>
+                    <p>Grande Florianópolis: Florianópolis, São José, Palhoça, Biguaçu, Santo Amaro da Imperatriz</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Líam Marido de Aluguel. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
